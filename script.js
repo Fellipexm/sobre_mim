@@ -1,18 +1,18 @@
-function toggleMode() {
-   const html = document.documentElement
-      html.classList.toggle("ligth")
+const root = document.documentElement;
+const avatar = document.getElementById("avatar");
 
-      const img = document.querySelector("#profile img")
-
-
-   if (html.classList.contains("ligth")) {
-    img.setAttribute("src", "assets/avatar-light.jpg")
-
-   } else {
-    img.setAttribute("src", "assets/avatar.jpg")
-   }
-
+function applyTheme(light) {
+  root.classList.toggle("light", light);
+  avatar.src = light ? "assets/avatar-light.jpg" : "assets/avatar.jpg";
 }
 
+function toggleMode() {
+  const light = !root.classList.contains("light");
+  applyTheme(light);
+  try { localStorage.setItem("tema", light ? "light" : "dark"); } catch (e) {}
+}
 
-
+// Lembra a escolha; sem escolha, segue o tema do sistema
+let saved = null;
+try { saved = localStorage.getItem("tema"); } catch (e) {}
+applyTheme(saved ? saved === "light" : window.matchMedia("(prefers-color-scheme: light)").matches);

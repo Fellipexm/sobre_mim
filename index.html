@@ -4,116 +4,115 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sobre Mim </title>
+  <title>Fellipe Ribeiro Martins | Sobre mim</title>
+  <link rel="icon" href="assets/do-utilizador.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700;800&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="./style.css" />
-  <link rel="icon" href="assets/do-utilizador.png">
 </head>
 
 <body>
-  <div id="container">
-    <div id="profile">
-      <div id="switch" onclick="toggleMode()">
-        <button></button>
-        <span></span>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="back" href="https://fellipe.vercel.app/" aria-label="Voltar para o portfólio">
+      <img src="assets/teste-removebg-preview.png" alt="Logo" />
+    </a>
+    <button id="switch" class="switch" type="button" onclick="toggleMode()" aria-label="Alternar tema claro/escuro">
+      <span class="switch-knob"></span>
+    </button>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <img class="avatar" id="avatar" src="assets/avatar.jpg" alt="Foto do Fellipe" />
+      <div>
+        <h1>Fellipe Ribeiro Martins</h1>
+        <p class="handle">@fellipermartins · Divinópolis, MG</p>
+        <p class="tagline">Tecnologia da Informação: hardware, redes e desenvolvimento de software.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/fellipermartins" target="_blank" rel="noopener"
+            aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+          <a href="https://github.com/Fellipexm" target="_blank" rel="noopener" aria-label="GitHub"><ion-icon
+              name="logo-github"></ion-icon></a>
+          <a href="https://www.linkedin.com/in/fellipe-ribeiro-551097295/" target="_blank" rel="noopener"
+            aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+        </div>
       </div>
+    </section>
 
-      <img src="assets/avatar.jpg" alt="Foto do Fellipe" />
-      <p>@fellipermartins</p>
-    </div>
-    <p class="back"><a href="https://fellipe.vercel.app/"><img src="assets/teste-removebg-preview.png"
-          style="width: 130px;"></p></a>
+    <section class="card bio">
+      <p>Sou um profissional de Tecnologia da Informação com experiência em hardware, redes de computadores e
+        desenvolvimento de software. Gosto de analisar, projetar e implementar soluções que deixam as operações de uma
+        empresa mais eficientes, sempre buscando inovação nos problemas complexos que aparecem pelo caminho.</p>
+      <p>Aprendo rápido e me adapto bem às mudanças do setor. Trabalho com boas práticas como ITIL e Agile, o que
+        garante qualidade e agilidade nas entregas. Da configuração de infraestruturas seguras ao desenvolvimento de
+        software, meu objetivo é alinhar tecnologia e negócio para agregar valor.</p>
+    </section>
 
-    <h1 class="h1"> Fellipe Ribeiro Martins</h1>
-    <div class="MInha">
+    <section class="card">
+      <h2>Formação acadêmica 🎓</h2>
+      <ol class="timeline">
+        <li><strong>Ensino Fundamental</strong><span>Escola Estadual Miguel Couto · Divinópolis, MG</span></li>
+        <li><strong>Ensino Médio</strong><span>Dona Antônia Valadares · Divinópolis, MG</span></li>
+        <li><strong>Técnico em Informática</strong><span>Senac Minas · Divinópolis, MG</span></li>
+        <li class="current"><strong>Sistemas de Informação <em>cursando · 1º/8 períodos</em></strong><span>Faculdade UNA
+            · Divinópolis, MG</span></li>
+      </ol>
+    </section>
 
-      <p>Como profissional experiente em Tecnologia da Informação, com vasta experiência em hardware, redes de
-        computadores e
-        desenvolvimento de software, estou entusiasmado com a oportunidade de continuar contribuindo para os processos
-        de TI da
-        empresa. Tenho habilidades comprovadas na análise, projeto e implementação de soluções tecnológicas que otimizam
-        operações e melhoram a eficiência organizacional. Ao longo de minha carreira, dediquei-me a identificar e
-        solucionar
-        desafios complexos, sempre buscando inovação e excelência nas soluções apresentadas.
-      </p>
-
-      <br>
-      <p>
-        Possuo forte capacidade de adaptação e aprendizado contínuo, o que me permite acompanhar as rápidas mudanças
-        tecnológicas do setor. Além disso, sou comprometido com a prática de boas metodologias, como ITIL e Agile, que
-        garantem
-        maior qualidade e agilidade na entrega dos projetos. Minha experiência abrange desde a configuração de
-        infraestruturas
-        robustas e seguras até o desenvolvimento de softwares que alinham necessidades de negócio e tecnologia, visando
-        sempre
-        agregar valor aos objetivos da empresa.
-      </p>
-      <br>
-
-      <br>
-
-
-      <div class="certificados">
-
-        <div class="academy">
-
-          <h3 id="center">Formação Acadêmica 👨‍🎓🥇 </h3>
-
-          <ul>
-            <li>Ensino Fundamental Completo - Escola Estadual Miguel Couto / Divinópolis - MG </li>
-            <li>Ensino Médio Completo - Dona Antônia Valadares / Divinópolis - MG </li>
-            <li>Técnico em Informática Completo - Senac Minas / Divinópolis - MG </li>
-            <li>Sistemas de Informação 1/8 - Faculdade UNA Divinópolis - MG </li>
+    <section class="card">
+      <h2>Certificados complementares 🏆</h2>
+      <div class="groups">
+        <div class="group">
+          <h3>Cloud e DevOps</h3>
+          <ul class="chips">
+            <li>Cloud Computing <small>Ada Tech</small></li>
+            <li>Docker <small>LinuxTips</small></li>
+            <li>Terminal Linux <small>LinuxTips</small></li>
+            <li>AWS <small>Jornada do Dev</small></li>
           </ul>
         </div>
-
-        <h3 id="center">Certificados Complementares 🏆 <h3>
-            <ul>
-              <li>Curso de ingles para T.I - Senac Minas</li>
-              <li>Fundamentos de TI hardware e software - Fundação Bradesco</li>
-              <li>Cloud Computing - Ada Tech</li>
-              <li>Certificação Docker - LinuxTips</li>
-              <li>Certificação Terminal Linux - LinuxTips</li>
-              <li>Curso de JavaScript do Zero - Trybe</li>
-              <li>Curso Discover de Front-End - Rocketseat</li>
-              <li>Java Essentials - LinuxTips</li>
-              <li>Python Essentials - LinuxTips</li>
-              <li>Curso de Node.js - IPED</li>
-              <li>Curso Green Software Developer - DIO</li>
-              <li>Certificação em AWS - Jornada do Dev</li>
-              <li>Green Software Development - DIO</li>
-              <li>Noções básicas de rede - Cisco Networking Academy</li>
-              <li>Curso de Defesa de Rede - Cisco Networking Academy </li>
-              <li>Curso de SAP H4NA Básico (UP Cursos)</li>
-              <li>Fundamentos de Engenharia De Dados - Data Science Academy</li>
-            </ul>
-
-            <center>
-              <a href="https://sobre-mim-virid.vercel.app/assets/Fellipe.pdf" id="curri" target="_blank">Baixe meu
-                currículo</a>
-            </center>
-
+        <div class="group">
+          <h3>Programação</h3>
+          <ul class="chips">
+            <li>JavaScript do Zero <small>Trybe</small></li>
+            <li>Discover Front-End <small>Rocketseat</small></li>
+            <li>Node.js <small>IPED</small></li>
+            <li>Java Essentials <small>LinuxTips</small></li>
+            <li>Python Essentials <small>LinuxTips</small></li>
+            <li>Green Software Developer <small>DIO</small></li>
+            <li>Green Software Development <small>DIO</small></li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3>Redes e infraestrutura</h3>
+          <ul class="chips">
+            <li>Noções básicas de rede <small>Cisco Networking Academy</small></li>
+            <li>Defesa de Rede <small>Cisco Networking Academy</small></li>
+            <li>Fundamentos de TI: hardware e software <small>Fundação Bradesco</small></li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3>Dados, gestão e idiomas</h3>
+          <ul class="chips">
+            <li>Fundamentos de Engenharia de Dados <small>Data Science Academy</small></li>
+            <li>SAP S/4HANA Básico <small>UP Cursos</small></li>
+            <li>Inglês para T.I. <small>Senac Minas</small></li>
+          </ul>
+        </div>
       </div>
+    </section>
 
+    <a class="cta" href="https://sobre-mim-virid.vercel.app/assets/Fellipe.pdf" target="_blank" rel="noopener">Baixar
+      currículo (PDF)</a>
+  </main>
 
-    </div>
-    <div id="social-links">
-      <a href="https://www.instagram.com/fellipermartins" target="_blank">
-        <ion-icon name="logo-instagram"></ion-icon>
-      </a>
-      <a href="https://github.com/Fellipexm" target="_blank">
-        <ion-icon name="logo-github"></ion-icon>
-      </a>
-      <a href="https://www.linkedin.com/in/fellipe-ribeiro-551097295/" target="_blank">
-        <ion-icon name="logo-linkedin"></ion-icon>
-      </a>
-    </div>
-  </div>
+  <footer><a href="https://www.instagram.com/fellipermartins" target="_blank" rel="noopener">Fellipe</a></footer>
 
-
-  <footer>
-
-    <a href="https://www.instagram.com/fellipermartins">Fellipe</a>
-  </footer>
   <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
   <script src="./script.js"></script>
